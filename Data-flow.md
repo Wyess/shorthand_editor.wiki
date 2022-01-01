@@ -1,0 +1,1 @@
+Input text -> An array of instances of character class -> An SVG element
